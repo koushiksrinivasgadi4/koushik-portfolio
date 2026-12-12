@@ -1,4 +1,3 @@
-
 export const profile = {
   name: 'Koushik Srinivas Gadi',
   initials: 'KSG',
@@ -16,7 +15,7 @@ export const skillGroups = [
   {
     title: 'Java & Backend',
     note: 'Backend development',
-    skills: ['Java', 'Spring Boot']
+    skills: ['Java', 'Spring Boot', 'Spring Security', 'Hibernate', 'REST APIs']
   },
   {
     title: 'Programming',
@@ -26,15 +25,14 @@ export const skillGroups = [
   {
     title: 'Frontend',
     note: 'Web development',
-    skills: ['React']
+    skills: ['React', 'HTML', 'CSS']
   },
   {
     title: 'Database',
     note: 'Data management',
-    skills: ['MySQL']
+    skills: ['MySQL', 'PostgreSQL']
   },
 ];
-
 
 export const projects = [
   {
@@ -73,17 +71,22 @@ export const projects = [
   {
     number: '03',
     title: 'Hospital Management System',
-    category: 'Personal Project',
-    status: 'In Progress',
-    description: 'A hospital management application designed to manage patient records, doctor information and appointment scheduling using Java backend technologies and a relational database.',
+    category: 'Full Stack Development',
+    status: 'Developed project',
+    description: 'Built a full-stack hospital management application with Java Spring Boot, React and MySQL. Includes patient and doctor management, appointment scheduling, billing, secure authentication, role-based access for Admin, Doctor and Receptionist, analytics and reports.',
     stack: [
-      'Java',
+      'Java 21',
       'Spring Boot',
+      'Spring Security',
+      'Spring Data JPA',
+      'Hibernate',
       'MySQL',
+      'React',
+      'JavaScript',
       'REST APIs'
     ],
     icon: 'hospital',
-    github: '',
+    github: 'https://github.com/koushiksrinivasgadi4/hospital-management-system',
     demo: '',
   },
   {
@@ -101,7 +104,6 @@ export const projects = [
     demo: '',
   },
 ];
-
 
 export const journey = [
   {
